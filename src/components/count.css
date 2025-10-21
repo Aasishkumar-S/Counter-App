@@ -1,0 +1,35 @@
+body{
+    background :#84dcc1;
+}
+.container{
+    background-color: rgb(20, 126, 213);
+    color: #fff;
+    width: 40%;
+    text-align: center;
+    padding: 10px;
+    position: absolute;
+    left: 27%;
+    top: 30%;
+    height: 200px;
+    border-radius: 30px;
+    border: solid 5px #8b0797;
+
+}
+button{
+    background-color: rgb(160, 7, 7);
+    color: #fff;
+    margin: 5px;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 15px;
+    outline: none;
+    
+}
+button:hover{
+    background-color: #d40f0f;
+    outline: none;
+    padding: 12px;
+}
+p{
+    font-size: 40px;
+}
